@@ -1,0 +1,12 @@
+{
+  "name": "t3-cua",
+  "private": true,
+  "description": "Scout computer use for T3 Code",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "install-t3": "node scripts/install.mjs",
+    "uninstall-t3": "node scripts/install.mjs --uninstall",
+    "test": "node --test test/install.test.mjs"
+  }
+}
